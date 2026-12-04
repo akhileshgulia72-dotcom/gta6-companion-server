@@ -17,6 +17,7 @@ Edit the feature-specific JSON files in the `akhileshgulia72-dotcom/gta6-compani
 - `vehicles.json`: original fictional vehicle-concept names.
 - `rewards.json`: six task values, seven check-in values, eight spin values and eight probability weights totaling 100.
 - `app.json`: schemaVersion, announcement, version and updatedAt metadata.
+- `ads.json`: SDK demo-ad enablement, display formats, minimum interstitial cooldown and local rewarded-video amount. Fixed Google test unit IDs cannot be changed remotely.
 
 ## Editing questions
 
@@ -38,7 +39,7 @@ Exactly five questions are required by this version's daily-five UI. Correct ans
 
 ## Reliable updates
 
-All nine feature files are downloaded and assembled into a validated local snapshot before replacing the current library. A missing or invalid feature file rejects the entire refresh, keeping the last complete snapshot. Unsupported schemas, duplicate IDs, invalid answer indices, invalid dates, non-HTTPS source links, bad reward weights and oversized responses are rejected. The app keeps its last usable offline cache, with an included catalog for a first offline launch. Each file and the assembled library are capped at 1 MiB. Requests have a 15-second deadline per file. Empty news/tip/template collections display explicit empty states.
+All ten feature files are downloaded and assembled into a validated local snapshot before replacing the current library. A missing or invalid feature file rejects the entire refresh, keeping the last complete snapshot. Unsupported schemas, duplicate IDs, invalid answer indices, invalid dates, non-HTTPS source links, bad reward weights and oversized responses are rejected. The app keeps its last usable offline cache, with an included catalog for a first offline launch. Each file and the assembled library are capped at 1 MiB. Requests have a 15-second deadline per file. Empty news/tip/template collections display explicit empty states.
 
 Keep IDs stable when reordering content. Changing a guide ID creates a new bookmark/history identity; changing a preparation step ID resets that step's completion for saved plans. A saved plan retains crew names and notes, while completion is reconciled to the current template's step IDs.
 
@@ -57,3 +58,5 @@ The app entry point does not initialize Firebase Authentication, Firestore, Func
 Send notification payloads using your Firebase project's messaging tools / trusted Admin SDK, targeting the chosen topic. Optional data field `route` accepts `/news`, `/tips`, `/heists`, `/home`, `/explore`, `/tasks`, `/quiz`, `/draw` or `/checkin`. Do not embed Firebase server credentials in the app or public repository. Existing Android `google-services.json` must match package `com.agdevelops.gta6onlinecompanion`. Real delivery requires a physical device / valid Google Play services and project messaging setup; unit tests do not prove delivery.
 
 Sharing is through the device share sheet; it does not use Firebase. Local plans and coin balances have no cloud backup and can be erased by uninstalling or clearing app storage. Local clocks and storage are user-controlled, so daily rewards are not suitable for competitive ranking or valuable prizes.
+
+SDK test-ad setup: [ADMOB_TESTING.md](ADMOB_TESTING.md).
