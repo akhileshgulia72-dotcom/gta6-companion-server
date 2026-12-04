@@ -1,0 +1,38 @@
+[
+  {
+    "id": "crew-roles",
+    "title": "Agree on crew roles before you start",
+    "category": "Crew planning",
+    "body": "Assign one clear responsibility to each player. Record the crew names and roles in your plan, then share the briefing before your session."
+  },
+  {
+    "id": "payout-budget",
+    "title": "Budget the costs first",
+    "category": "Money planning",
+    "body": "Enter your expected payout and shared costs before dividing the remainder. Treat estimates as your own inputs, not guaranteed in-game earnings."
+  },
+  {
+    "id": "session-check",
+    "title": "Run a quick session check",
+    "category": "Preparation",
+    "body": "Confirm your platform, connection, available play time and voice-chat settings. A short preparation checklist keeps the group aligned."
+  },
+  {
+    "id": "break-plan",
+    "title": "Make room for a break",
+    "category": "Wellbeing",
+    "body": "Use the session timer to plan a stopping point. It restores remaining time when you return to the app; it does not sound a background alarm."
+  },
+  {
+    "id": "save-brief",
+    "title": "Save and share the briefing",
+    "category": "Crew planning",
+    "body": "Keep your plan's notes concise: the goal, player responsibilities and what remains to prepare. Use Share briefing to send a text copy through your device's share sheet."
+  },
+  {
+    "id": "account-safety",
+    "title": "Protect your game account",
+    "category": "Account safety",
+    "body": "Keep passwords and recovery codes private. Never put account credentials in a crew briefing. This companion does not need your game account login."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "first-briefing",
+    "title": "Build your first crew briefing",
+    "category": "Online guides",
+    "body": "Open Heist planner and choose an editorial template. Add crew names, assign roles, and check off preparation steps. Enter your own payout estimates, save the plan, then share a text briefing with your crew. These are customizable session plans, not confirmed GTA VI mission instructions."
+  },
+  {
+    "id": "smart-budget",
+    "title": "Plan a virtual purchase target",
+    "category": "Money guides",
+    "body": "Set a specific target and record it in Player toolkit. Use your own current game balance and expected costs. Companion coins are a separate local reward system and cannot be transferred to any game."
+  },
+  {
+    "id": "comfortable-session",
+    "title": "Create a comfortable gaming session",
+    "category": "Tips & tricks",
+    "body": "Choose a suitable session duration, check your accessibility settings and leave time for breaks. Use the toolkit timer and crew notes to agree on a natural stopping point."
+  },
+  {
+    "id": "garage-concepts",
+    "title": "Explore the original concept garage",
+    "category": "Vehicles",
+    "body": "The garage contains original fictional design concepts for this companion. They are not confirmed GTA VI vehicles and have no official performance statistics."
+  }
+]

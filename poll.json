@@ -1,0 +1,10 @@
+{
+  "id": "next-session-v1",
+  "question": "What is your next session style?",
+  "options": [
+    "Solo exploration",
+    "Two-player co-op",
+    "Full crew session",
+    "Relaxed driving"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "companion-knowledge-v1",
+  "questions": [
+    {
+      "id": "coins",
+      "question": "What do companion coins represent?",
+      "options": [
+        "Real cash",
+        "Local virtual app rewards",
+        "Official game currency",
+        "Transferable credits"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Companion coins are local virtual rewards. They have no cash value and do not transfer into a game."
+    },
+    {
+      "id": "source",
+      "question": "Where should you verify official game announcements?",
+      "options": [
+        "Unverified reposts",
+        "A random comment",
+        "Rockstar's official channels",
+        "A crew estimate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Use official Rockstar channels to verify game announcements."
+    },
+    {
+      "id": "budget",
+      "question": "What should be deducted before splitting an estimated payout?",
+      "options": [
+        "Shared costs",
+        "Crew names",
+        "Checklist steps",
+        "Timer minutes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Deduct shared costs, then split the remaining amount."
+    },
+    {
+      "id": "privacy",
+      "question": "Which detail belongs in a crew briefing?",
+      "options": [
+        "Your password",
+        "Recovery codes",
+        "A private login token",
+        "Your agreed role"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Share planning responsibilities, never passwords, tokens or recovery codes."
+    },
+    {
+      "id": "break",
+      "question": "Which habit supports a comfortable session?",
+      "options": [
+        "Skipping every break",
+        "Planning regular breaks",
+        "Sharing passwords",
+        "Ignoring accessibility settings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Regular breaks and suitable settings support comfortable play."
+    }
+  ]
+}

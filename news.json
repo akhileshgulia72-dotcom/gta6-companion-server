@@ -1,0 +1,22 @@
+[
+  {
+    "id": "welcome-briefing",
+    "title": "Your companion briefing is live",
+    "category": "App update",
+    "publishedAt": "2026-12-04T12:00:00Z",
+    "summary": "News, tips, quiz questions and planning templates now arrive from our GitHub content library.",
+    "body": "Welcome to the companion briefing. Browse curated news and practical tips, test your knowledge, and prepare a crew plan. Pull to refresh for published content changes. Personal plans and companion coins are stored on your device, not in a cloud account.",
+    "source": "AG Develops editorial",
+    "sourceUrl": "https://github.com/akhileshgulia72-dotcom/gta6-companion-server"
+  },
+  {
+    "id": "official-news",
+    "title": "Keep official announcements in your news loop",
+    "category": "Editorial",
+    "publishedAt": "2026-12-04T11:00:00Z",
+    "summary": "A direct route to Rockstar's official GTA VI page and Newswire.",
+    "body": "For release details, trailers and official announcements, check Rockstar Games directly. This app is an unofficial fan companion. Our editorial planning templates do not claim to describe confirmed GTA VI heists, payouts or game mechanics.",
+    "source": "Official source directory",
+    "sourceUrl": "https://www.rockstargames.com/VI"
+  }
+]

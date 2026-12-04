@@ -1,0 +1,103 @@
+[
+  {
+    "id": "stealth-briefing",
+    "title": "Stealth crew briefing",
+    "description": "A flexible preparation board for a focused co-op session.",
+    "label": "Custom game-session template",
+    "crewSize": 2,
+    "roles": [
+      "Coordinator",
+      "Support",
+      "Driver",
+      "Lookout"
+    ],
+    "steps": [
+      {
+        "id": "goal",
+        "title": "Agree on the session objective"
+      },
+      {
+        "id": "crew",
+        "title": "Assign every crew member a role"
+      },
+      {
+        "id": "setup",
+        "title": "Check game settings and voice chat"
+      },
+      {
+        "id": "budget",
+        "title": "Review your own budget estimates"
+      },
+      {
+        "id": "brief",
+        "title": "Share the final crew briefing"
+      }
+    ]
+  },
+  {
+    "id": "four-player",
+    "title": "Four-player operation",
+    "description": "Get a full squad organized before you play.",
+    "label": "Custom game-session template",
+    "crewSize": 4,
+    "roles": [
+      "Leader",
+      "Navigator",
+      "Driver",
+      "Support"
+    ],
+    "steps": [
+      {
+        "id": "availability",
+        "title": "Confirm all four players are available"
+      },
+      {
+        "id": "roles",
+        "title": "Agree on responsibilities"
+      },
+      {
+        "id": "settings",
+        "title": "Confirm platform and session settings"
+      },
+      {
+        "id": "cuts",
+        "title": "Agree on estimated payout cuts"
+      },
+      {
+        "id": "review",
+        "title": "Review the plan together"
+      }
+    ]
+  },
+  {
+    "id": "solo-prep",
+    "title": "Solo preparation run",
+    "description": "A personal checklist for your next gaming session.",
+    "label": "Custom game-session template",
+    "crewSize": 1,
+    "roles": [
+      "Solo player",
+      "Coordinator",
+      "Driver",
+      "Support"
+    ],
+    "steps": [
+      {
+        "id": "target",
+        "title": "Choose one achievable session goal"
+      },
+      {
+        "id": "time",
+        "title": "Set a session time limit"
+      },
+      {
+        "id": "resources",
+        "title": "Check your own available resources"
+      },
+      {
+        "id": "notes",
+        "title": "Record what to try next time"
+      }
+    ]
+  }
+]
