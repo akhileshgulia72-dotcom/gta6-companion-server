@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "banners": true,
+  "nativeFeed": true,
+  "interstitials": true,
+  "rewarded": true,
+  "cooldownSeconds": 180,
+  "rewardCoins": 25
+}
